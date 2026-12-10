@@ -1,0 +1,12 @@
+/build/
+/local/
+__pycache__/
+*.pyc
+*.swf
+*.swc
+*.log
+*.pem
+*.key
+*.p12
+*.ppk
+.env

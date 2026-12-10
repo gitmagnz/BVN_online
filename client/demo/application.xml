@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application xmlns="http://ns.adobe.com/air/application/50.2">
+    <id>dev.bvnonline.rollbackdemo</id>
+    <versionNumber>1.0.0</versionNumber>
+    <filename>BVNOnlineDemo</filename>
+    <initialWindow>
+        <content>launch.swf</content>
+        <width>640</width>
+        <height>360</height>
+        <visible>true</visible>
+        <title>BVN_online rollback demo</title>
+    </initialWindow>
+</application>
